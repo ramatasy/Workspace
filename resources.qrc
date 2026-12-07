@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="Workspace.ico">assets/icons/Workspace.ico</file>
+        <file alias="calendar-days.svg">assets/icons/calendar-days.svg</file>
+        <file alias="calendar-plus.svg">assets/icons/calendar-plus.svg</file>
+        <file alias="check.svg">assets/icons/check.svg</file>
+        <file alias="circle-check.svg">assets/icons/circle-check.svg</file>
+        <file alias="edit.svg">assets/icons/edit.svg</file>
+        <file alias="folder-kanban.svg">assets/icons/folder-kanban.svg</file>
+        <file alias="folder-plus.svg">assets/icons/folder-plus.svg</file>
+        <file alias="layout-dashboard.svg">assets/icons/layout-dashboard.svg</file>
+        <file alias="list-todo.svg">assets/icons/list-todo.svg</file>
+        <file alias="repeat.svg">assets/icons/repeat.svg</file>
+        <file alias="settings.svg">assets/icons/settings.svg</file>
+        <file alias="trash.svg">assets/icons/trash.svg</file>
+    </qresource>
+</RCC>

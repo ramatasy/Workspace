@@ -1,0 +1,30 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# Release directories and archives
+Workspace_v1.0/
+*.zip
+
+# IDE settings
+.vscode/
+.idea/
+*.user
+
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.so
+*.dylib
+
+# Local configuration and secrets
+.env
+.env.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
